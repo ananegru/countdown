@@ -1,4 +1,5 @@
 # countdown
+![CI](https://github.com/ananegru/countdown/actions/workflows/github-actions.yml/badge.svg)
 
 Countdown is a Python web application built with FastAPI. It currently exposes
 a health endpoint to confirm the service is running.
